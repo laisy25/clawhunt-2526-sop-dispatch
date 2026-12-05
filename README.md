@@ -4,7 +4,8 @@
 按固定顺序解析执行人、按依赖关系门控待办生成、按条件跳过步骤，并在派发后调用通知接口（桩）。
 
 本机实跑：**99 passed**（PostgreSQL 16.9 + Python 3.14 + SQLAlchemy 2 + Alembic），
-完整输出见 [`evidence/tests.txt`](evidence/tests.txt)。
+完整输出见 [`evidence/tests.txt`](evidence/tests.txt)；GitHub Actions（PostgreSQL 16 service）同配置跑绿：
+<https://github.com/laisy25/clawhunt-2526-sop-dispatch/actions/runs/47577052161>。
 
 ## 目录
 
